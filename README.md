@@ -254,7 +254,7 @@ streamlit
 jupyter
 ipykernel
 
- Streamlit app Demo - 
+ Streamlit app Demo - https://bird-species-observation-analysis-91.streamlit.app/
 ---
 
 ## 👨‍💻 Author
